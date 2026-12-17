@@ -1,0 +1,30 @@
+# Dependencies and build
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local tenant databases (recreate with `npm run seed`)
+data/
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Test / coverage / temp
+coverage/
+.nyc_output/
+tmp/
+temp/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Env (none required for this exercise; keep out of archives)
+.env
+.env.*
